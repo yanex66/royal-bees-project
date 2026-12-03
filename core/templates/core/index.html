@@ -358,6 +358,13 @@
             justify-content: space-between;
         }
 
+        .testimonial-comment {
+            max-height: 280px;
+            overflow-y: auto;
+            overscroll-behavior-y: contain;
+            -webkit-overflow-scrolling: touch;
+        }
+
         .quote-icon {
             color: var(--school-cream-dark);
             font-size: 2.5rem;
@@ -577,7 +584,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6 mb-5 mb-lg-0">
                         <div class="image-stack animate__animated animate__fadeInLeft">
-                            <img src="{% static 'core/images/Rimages/WhatsApp Image 2025-06-03 at 08.26.33_122e1df8.jpg' %}" alt="Students Study" loading="lazy" decoding="async">
+                            <img src="{% static 'core/images/Rimages/students-group-cropped.jpg' %}" alt="Students Study" loading="lazy" decoding="async">
                             
                             <div class="experience-badge">
                                 <small style="display: block; font-size: 0.95rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--school-cream);">Founded</small>
@@ -699,7 +706,7 @@
                 <div class="testimonial-scroller-container">
                     <div class="testimonial-track">
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "Royal Bees Schools has been a blessing to my family. The transformation I've seen in my children's academic performance and confidence is simply amazing. They truly care about the total child."
@@ -712,7 +719,7 @@
                         </div>
                         
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "The facilities here are second to none. My son loves the coding club and the science laboratory. It's rare to find a school that balances technology with strong moral values so well."
@@ -725,7 +732,7 @@
                         </div>
 
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "I moved my daughter here last year, and her reading and spoken English have improved drastically. The teachers are so patient and professional. I highly recommend Royal Bees!"
@@ -738,7 +745,7 @@
                         </div>
 
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "What impressed me most is the discipline. They don't just teach academics; they mold the character of the children. My boys are much more responsible at home now."
@@ -751,7 +758,7 @@
                         </div>
 
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "The sports festival and cultural days are always well organized. The school ensures students are physically active and proud of their heritage, not just buried in books all day."
@@ -764,7 +771,7 @@
                         </div>
 
                         <div class="testimonial-item">
-                            <div>
+                            <div class="testimonial-comment">
                                 <i class="fas fa-quote-left quote-icon"></i>
                                 <p style="font-style: italic; color: #555; line-height: 1.6;">
                                     "The management is very responsive. Whenever there is an issue or concern, they handle it swiftly. The communication between the school and parents is excellent."
